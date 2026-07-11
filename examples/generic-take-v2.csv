@@ -1,0 +1,10 @@
+time_ms,action,event_type,path,offset_ms,playback_id
+0,START,IGNITION,ExampleFont/out/out01.wav,0,1
+2400,STOP,IGNITION,ExampleFont/out/out01.wav,0,1
+3100,START,SMOOTH_SWING_LOW,ExampleFont/swing_low/layer01.wav,1200,2
+3370,STOP,SMOOTH_SWING_LOW,ExampleFont/swing_low/layer01.wav,0,2
+4200,START,SWING,ExampleFont/swing_short/swing07.wav,0,3
+4460,STOP,SWING,ExampleFont/swing_short/swing07.wav,0,3
+9000,START,RETRACTION,ExampleFont/in/in03.wav,0,4
+9800,STOP,RETRACTION,ExampleFont/in/in03.wav,0,4
+

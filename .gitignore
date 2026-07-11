@@ -1,0 +1,30 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Never publish implementation or assets here
+*.h
+*.cpp
+*.ino
+*.py
+*.bat
+*.bin
+*.elf
+*.hex
+*.map
+*.zip
+*.wav
+*.mp3
+*.mp4
+*.mov
+*.kdbx
+
+# Only generic examples should be committed
+Recordings/
+Exported_*/
+exports/
+!examples/
+!examples/*.csv
+!examples/*.txt
